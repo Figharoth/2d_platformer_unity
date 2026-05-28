@@ -1,0 +1,4 @@
+repository "Cloud Repositories/GryProjekt@1375478147301@cloud"
+  path "/"
+    br "/main"
+    co "/main"

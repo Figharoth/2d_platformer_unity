@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Bullet
+  - Enemy
+  - EnemyBullet
+  - BulletIcon
+  - HeartIcon
+  - Bat
+  - Skeleton
+  - Audio
+  - Ammo
+  - HealthPowerUp
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - BossBullets
+  - Water
+  - UI
+  - Ground
+  - HUD
+  - Boss
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: HUD
+    uniqueID: 3106091169
+    locked: 0
+  - name: Ground
+    uniqueID: 1787856579
+    locked: 0
+  - name: Backround
+    uniqueID: 568949405
+    locked: 0
+  - name: Shadows
+    uniqueID: 2364933747
+    locked: 0
